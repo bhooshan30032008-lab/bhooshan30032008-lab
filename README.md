@@ -6,13 +6,13 @@
 <br />
 
 <!-- Social Badges -->
-<a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME" target="_blank">
+<a href="https://www.linkedin.com/in/bhooshan-m-32a736389/" target="_blank">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
-<a href="mailto:YOUR_EMAIL@gmail.com">
+<a href="mailto:bhooshan30032008@gmail.com">
   <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
 </a>
-<a href="https://leetcode.com/u/YOUR_LEETCODE_USERNAME" target="_blank">
+<a href="https://leetcode.com/u/BhooshanM/" target="_blank">
   <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
 </a>
 
@@ -46,11 +46,3 @@ I'm **Bhooshan M**, a 2nd-year **B.Tech Computer Science & Engineering** student
 
 - **[`java-jdbc-projects`](https://github.com/bhooshan30032008-lab/java-jdbc-projects)** — Console applications (JDBC Demo, Library & Product Management) using Java and MySQL
 - **[`python-tkinter-projects`](https://github.com/bhooshan30032008-lab/python-tkinter-projects)** — Desktop GUI applications built with Python Tkinter
-
----
-
-<div align="center">
-
-![Bhooshan's GitHub Stats](https://github-readme-stats.vercel.app/api?username=bhooshan30032008-lab&show_icons=true&theme=tokyonight&hide_border=true)
-
-</div>
